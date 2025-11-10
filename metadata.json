@@ -1,0 +1,5 @@
+{
+  "name": "Artwork Mockup Studio",
+  "description": "An AI-powered web application to generate beautiful, realistic mockups of your artwork in various environments. Upload your art, choose a setting, and let AI create stunning visuals for you.",
+  "requestFramePermissions": []
+}
